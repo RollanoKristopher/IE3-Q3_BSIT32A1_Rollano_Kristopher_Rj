@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "BowlingApi.Controllers.GameController",
+    "Method": "Start",
+    "RelativePath": "api/Game/start",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BowlingApi.DTO.RegisterPlayersRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
